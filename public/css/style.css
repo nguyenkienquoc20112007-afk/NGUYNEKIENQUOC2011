@@ -1,0 +1,40 @@
+.th-cream-bg { background-color: #f3ede1; }
+.th-cream-text { background-color: #fbf6ec; }
+.letter-spacing { letter-spacing: 1px; }
+
+.th-hero { min-height: 65vh; background: #e7ded3 url('../images/slideshow-1_10f93c77-966b-42f0-86aa-4d863fbe8090_2048x.jpg') right center / contain no-repeat; }
+
+.th-shop-btn { 
+    background: #fff; border: 1px solid #000; padding: 10px 30px; 
+    text-transform: uppercase; font-weight: bold; cursor: pointer; transition: 0.3s;
+}
+.th-shop-btn:hover { background: #000; color: #fff; }
+
+.th-video-box { min-height: 400px; background-color: #f8f9fa; }
+.th-video-box video { width: 100%; height: 100%; object-fit: cover; }
+.html {
+    scroll-behavior: smooth;
+}
+.custom-header {
+    background-color: black;
+}
+
+@media (max-width: 991.98px) {
+    .custom-header {
+        background-color: white;
+    }
+}
+
+@media (min-width: 992px) {
+    #mainNav { 
+        display: flex !important;
+        background-color: white !important; 
+    }
+    .navbar-nav { flex-direction: row !important; }
+}
+
+.custom-header { background-color: black; }
+@media (max-width: 991.98px) {
+    .custom-header { background-color: white; }
+    .navbar-toggler i { color: black !important; }
+}
